@@ -1,66 +1,139 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+DreamBooks - Application Web de Gestion et Présentation de Livres
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+1. Informations générales
 
-## About Laravel
+- Nom et prénom de l'étudiant : Marrar Khadija
+- Intitulé du projet : DreamBooks – Site web de présentation et de gestion de livres.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+2. Description du projet
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+DreamBooks est une application web développée avec le framework Laravel. Elle permet de présenter des livres, des auteurs et différentes catégories de livres à travers une interface web.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+L'application dispose également d'un espace d'administration permettant de gérer les informations relatives aux livres, aux auteurs, aux catégories, aux médias et aux membres de l'équipe.
 
-## Learning Laravel
+3. Objectifs du projet
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Les principaux objectifs sont :
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- Développer une plateforme web dédiée aux livres.
+- Présenter les livres et leurs auteurs.
+- Organiser les livres par catégories.
+- Faciliter la gestion du contenu grâce à une interface d'administration.
+- Permettre aux visiteurs de contacter l'administration.
+- Mettre en pratique le développement web avec Laravel.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+4. Technologies utilisées
 
-## Laravel Sponsors
+Les technologies utilisées dans ce projet sont :
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+- Backend : PHP 8 et Laravel 9.
+- Frontend : HTML, CSS et JavaScript.
+- Framework CSS : Tailwind CSS.
+- JavaScript : Alpine.js.
+- Base de données : MySQL.
+- Gestion des dépendances PHP : Composer.
+- Gestion des dépendances JavaScript : NPM.
+- Outil de compilation : Vite.
 
-### Premium Partners
+5. Fonctionnalités réalisées
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+5.1. Partie Frontend (Visiteur)
 
-## Contributing
+- Affichage de la page d'accueil.
+- Présentation des livres.
+- Affichage des catégories.
+- Consultation des détails d'un livre.
+- Présentation des auteurs.
+- Consultation des détails d'un auteur.
+- Affichage de la galerie.
+- Présentation de la page À propos.
+- Formulaire de contact avec envoi d'e-mail.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+5.2. Partie Backend (Administration)
 
-## Code of Conduct
+- Gestion des auteurs : ajout, modification et suppression.
+- Gestion des catégories : ajout, modification et suppression.
+- Gestion des livres : ajout, modification et suppression.
+- Gestion des médias.
+- Gestion des membres de l'équipe.
+- Activation et désactivation des éléments.
+- Gestion du profil administrateur.
+- Modification du mot de passe.
+- Authentification des utilisateurs.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+6. Fonctionnalités restantes
 
-## Security Vulnerabilities
+Les fonctionnalités suivantes sont à vérifier et à compléter selon l'état final du projet :
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- Amélioration des tests et de la validation des formulaires.
+- Renforcement de la sécurité de l'espace d'administration.
+- Optimisation de l'affichage sur les appareils mobiles.
+- Amélioration de la documentation technique.
+- Préparation du déploiement en production.
 
-## License
+7. Prérequis
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Pour installer et exécuter le projet, il faut disposer de :
+
+- PHP version 8.0.2 ou supérieure.
+- Composer.
+- MySQL.
+- Node.js et NPM.
+- Un serveur local comme XAMPP ou Laragon.
+- Git.
+
+8. Installation et configuration
+
+Étape 1 : Cloner le projet
+
+git clone 
+
+Étape 2 : Accéder au dossier
+
+cd dreambooks-laravel
+
+Étape 3 : Installer les dépendances PHP
+
+composer install
+
+Étape 4 : Installer les dépendances JavaScript
+
+npm install
+
+Étape 5 : Configurer le fichier d'environnement
+
+Créer le fichier ".env" :
+
+cp .env.example .env
+
+Générer la clé de l'application :
+
+php artisan key:generate
+
+Créer une base de données nommée "dreambooks" dans phpMyAdmin.
+
+9. Importation de la base de données
+
+Le projet utilise les migrations Laravel pour créer la structure de la base de données.
+
+Après avoir créé la base de données et configuré le fichier ".env", exécuter :
+
+php artisan migrate
+
+Pour exécuter également les données initiales, si des Seeders sont disponibles :
+
+php artisan db:seed
+
+10. Lancement du projet
+
+Pour compiler les ressources frontend :
+
+npm run dev
+
+Dans un autre terminal, démarrer le serveur Laravel :
+
+php artisan serve
+
+Accéder ensuite à l'application depuis le navigateur :
+
+http://127.0.0.1:8000

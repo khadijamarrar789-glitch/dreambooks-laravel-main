@@ -72,7 +72,7 @@ Pour installer et exécuter le projet, il faut disposer de :
 
 Étape 1 : Cloner le projet
 
-git clone https://github.com/khadijamarrar789-glitch/DreamBook.git  
+git clone https://github.com/khadijamarrar789-glitch/dreambooks-laravel-main  
 
 Étape 2 : Accéder au dossier
 
